@@ -1,0 +1,6 @@
+[submodule "front"]
+	path = front
+	url = https://github.com/2850-johan/quiz_app_front.git
+[submodule "back"]
+	path = back
+	url = https://github.com/2850-johan/Projet-backend-Flutter.git
